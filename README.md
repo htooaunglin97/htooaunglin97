@@ -1,12 +1,25 @@
 # Hi there 👋, I'm Htoo Aung Lin
 
-\<p align="center">   \*\*Backend Developer | Java & Spring Boot | Distributed Systems Enthusiast\*\* \</p>
+<p align="center">
+  <strong>Backend Developer | Java & Spring Boot | Distributed Systems Enthusiast</strong>
+</p>
 
-\<p align="center">   Building reliable backend systems, exploring system design, and continuously improving as a software engineer. \</p>
+<p align="center">
+  Building reliable backend systems, exploring system design, and continuously improving as a software engineer.
+</p>
 
-\<p align="center">   \<a href="[https://portfolio-htoo-aung-lin.vercel.app](https://portfolio-htoo-aung-lin.vercel.app)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge)" alt="Portfolio" />   \</a>   \<a href="[https://github.com/htooaunglin97](https://github.com/htooaunglin97)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge)" alt="GitHub" />   \</a> \</p>
+<p align="center">
+  <a href="https://portfolio-htoo-aung-lin.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/htooaunglin97">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge" alt="GitHub" />
+  </a>
+</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=htooaunglin97&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=htooaunglin97\&label=Profile%20views\&color=0e75b6\&style=flat)" alt="Profile views" /> \</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=htooaunglin97&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
 ---
 
@@ -27,19 +40,27 @@
 
 ### Backend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,spring,nodejs,express,js,ts](https://skillicons.dev/icons?i=java,spring,nodejs,express,js,ts)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,js,ts" />
+</p>
 
 ### Databases & Messaging
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres,kafka](https://skillicons.dev/icons?i=mysql,mongodb,postgres,kafka)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,kafka" />
+</p>
 
 ### Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,angular](https://skillicons.dev/icons?i=html,css,js,ts,react,angular)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular" />
+</p>
 
 ### DevOps & Developer Tools
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,linux,git,github,gitlab,postman](https://skillicons.dev/icons?i=docker,kubernetes,linux,git,github,gitlab,postman)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,git,github,gitlab,postman" />
+</p>
 
 ---
 
@@ -66,10 +87,10 @@
 
 ## 📊 GitHub Statistics
 
-\<p>
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=htooaunglin97&show_icons=true&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=htooaunglin97\&show_icons=true\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" />
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=htooaunglin97&layout=compact&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=htooaunglin97\&layout=compact\&hide_border=true)" alt="Top languages" />
-\</p>
+<p>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=htooaunglin97&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=htooaunglin97&layout=compact&hide_border=true" alt="Top languages" />
+</p>
 
 ---
 
@@ -77,10 +98,10 @@
 
 - 🌐 Portfolio: [portfolio-htoo-aung-lin.vercel.app](https://portfolio-htoo-aung-lin.vercel.app/)
 - 🧑‍💻 GitHub: [@htooaunglin97](https://github.com/htooaunglin97)
-- 📧 Email: [htooaunglin0297@gmail.com](mailto\:htooaunglin0297@gmail.com)
+- 📧 Email: [htooaunglin0297@gmail.com](mailto:htooaunglin0297@gmail.com)
 
 ---
 
-\<p align="center">
-&#x20; \*\*Always learning. Always building. Always improving.\*\*
-\</p>
+<p align="center">
+  <strong>Always learning. Always building. Always improving.</strong>
+</p>
