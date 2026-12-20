@@ -30,9 +30,7 @@
 - 🔍 Exploring **System Design, Microservices, Distributed Systems, and Application Security**.
 - 🗄️ Working with relational and NoSQL databases, including MySQL, Oracle, and MongoDB.
 - ⚙️ Exploring infrastructure and engineering tools such as Docker, Kubernetes, Kafka, and Linux.
-- 🌱 Currently expanding my knowledge of **Rust, TypeScript, and modern frontend engineering**.
-- 🤖 Interested in AI-assisted software development and agentic coding workflows.
-- 🎯 Long-term goal: Become a strong backend engineer capable of designing and building production-grade systems.
+- 🌱 Currently expanding my knowledge of **Rust, TypeScript, and modern engineering**.
 
 ---
 
